@@ -1,13 +1,21 @@
 # TetrominoTiling
 
-## GitHub configuration
+有向テトロミノのとある組で長方形をタイリングするとき、一部のテトロミノが使えないことを示す。このリポジトリにある定理はその一例であり、証明の手段をコミュニティーに共有することを目的とする。
 
-To set up your new GitHub repository, follow these steps:
+有向テトロミノの名称は、[うめぼし氏による記法](https://gist.github.com/kishunankoubai/83d1bdfb5da763aded9ece0c5acb9d08)を使う。
 
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
+> **定理**
+> 
+> $I^h, J^{023}, S, Z^v, T^{03}$ で長方形を作るとき、 $J^3, S^h, Z^v, T^{03}$ は使用できない。
+> 
+> さらに、$J^0$ と $S^v$ の最も左の列は偶数列目を埋め、$J^2$ の最も左の列は奇数列目を埋める。
 
-After following the steps above, you can remove this section from the README file.
+使えない有向テトロミノを示すために、使える有向テトロミノの配置できる列に制約があるという事実を使うので、強い主張をしている。なお、長方形の最も左の列を $0$ 列目としている。
+
+なお、この README.md は Ogonek:Macron（以下、筆者）が、proof.md は生成 AI の Claude Sonnet 5.6（以下、Claude）がそれぞれすべて執筆した。
+
+証明の Lean コードは主に Claude が作成し、筆者が補完した。
+
+証明は、まず生成 AI の Gemini 4 Hydorogen（以下、Gemini） と Claude の協力のもと見つけたタイリングのパターンらしきものをもとに、筆者のアイデアでみずから証明を一度完成させ、Claude が簡潔な形に添削したものである。
+
+今回使用する論法はほかの組にも応用できる可能性があるため、Gemini に証明を自動で見つけるプログラムを書いてもらった。そちらも準備ができしだい公開したい。
